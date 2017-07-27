@@ -1,1 +1,1 @@
-### [Roles & Styles](https://github.com/navett52/Argonauts/wiki/Argonauts#roles--styles)
+### [Roles & Styles](https://github.com/navett52/Argonauts/wiki#roles--styles)
