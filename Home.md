@@ -4,7 +4,9 @@ Currently Argonauts will be made to be utilized by Denizen. In the future it wil
 
 ## Roles & Styles
 
-Our system is comprised of **Roles** and **Styles**. If you are familiar with MMORPG's you might already know what a role is. For any who aren't a **Role** _is the mechanic you fulfill in combat._ Normall there are 3 basic roles: _Tank, Damage, and Healer._
+Our system is comprised of **Roles** and **Styles**.
+
+If you are familiar with MMORPG's you might already know what a role is. For any who aren't a **Role** _is the mechanic you fulfill in combat._ Normall there are 3 basic roles: _Tank, Damage, and Healer._
 
 * Tank: Normally has more defense and health than the other two roles and specializes in keeping the attention of all enemies. This means they will take a lot of damage, hence their normally higher defense and health.
 * Damage: Normally has less health and defense than a tank, but has heightened attack and abilities to raise their attack or the attack power of others. Their purpose is to take care of enemies quickly.
